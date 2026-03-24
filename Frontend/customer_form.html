@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HFRMS | Customer</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+  <i class="fas fa-user-friends"></i>
+  Customer Management
+</div>
+
+<div class="container">
+  <form action="../backend/insert.php" method="post">
+    <h3><i class="fas fa-user-plus"></i> Add New Customer</h3>
+    
+    <input type="text" name="customer_id" placeholder="Customer ID (leave blank for auto)">
+    <input type="text" name="customer_name" placeholder="Full Name" required>
+    <input type="text" name="phone" placeholder="Phone Number" required>
+    
+    <div class="button-group">
+      <input type="submit" value="Add Customer">
+      <button type="button" class="back" onclick="location.href='index.html'">← Back to Dashboard</button>
+    </div>
+  </form>
+</div>
+
+</body>
+</html>

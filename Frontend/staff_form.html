@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HFRMS | Staff</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+  <i class="fas fa-user-tie"></i>
+  Staff Management
+</div>
+
+<div class="container">
+  <form action="../backend/insert.php" method="post">
+    <h3><i class="fas fa-users"></i> Add Staff Member</h3>
+    
+    <input type="text" name="staff_id" placeholder="Staff ID (leave blank for auto)">
+    <input type="text" name="staff_name" placeholder="Staff Name" required>
+    <input type="text" name="role" placeholder="Role (Chef, Waiter, Manager)" required>
+    
+    <div class="button-group">
+      <input type="submit" value="Add Staff">
+      <button type="button" class="back" onclick="location.href='index.html'">← Back</button>
+    </div>
+  </form>
+</div>
+
+</body>
+</html>

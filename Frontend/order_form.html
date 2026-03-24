@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>HFRMS | Orders</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<div class="navbar">
+  <i class="fas fa-clipboard-list"></i>
+  Order Management
+</div>
+
+<div class="container">
+  <form action="../backend/insert.php" method="post">
+    <h3><i class="fas fa-shopping-cart"></i> Create New Order</h3>
+    
+    <input type="text" name="order_id" placeholder="Order ID (e.g., ORD001)" required>
+    <input type="text" name="customer_id" placeholder="Customer ID (e.g., C001)" required>
+    <input type="text" name="staff_id" placeholder="Staff ID (e.g., S001)" required>
+    <input type="date" name="order_date" required>
+    
+    <div class="button-group">
+      <input type="submit" value="Create Order">
+      <button type="button" class="back" onclick="location.href='index.html'">← Back</button>
+    </div>
+  </form>
+</div>
+
+</body>
+</html>
